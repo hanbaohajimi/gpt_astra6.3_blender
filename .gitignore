@@ -1,0 +1,19 @@
+# Local Blender output, build caches and backups
+/scratch/
+/renders/
+/交付/renders/
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.py[cod]
+*.part
+*.tmp
+*.log
+*.zip
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
